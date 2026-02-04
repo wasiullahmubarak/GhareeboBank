@@ -1,0 +1,1 @@
+Project Overview  GhareeboBank This project is designed for beginners and intermediate Python learners to practice functions, dictionaries, loops, and input handling.  Users can create accounts, deposit and withdraw money, and check their balances, all within a secure PIN-protected system.
